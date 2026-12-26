@@ -1,0 +1,12 @@
+# Veranderingen
+
+- **1.0.0 (concept):** START-HIER met uitleg om te kopiëren. Nis Viral Content met 60 frameworks en 83 lessen, elk met voorbeelden, ingedeeld in top, middle en bottom of funnel. Nieuwe route van niche-onderzoek naar script: `viral-route`.
+- **0.9.0:** Onderwerpen en 29 frameworks, gekoppeld aan het Contentbord. Nieuwe naam: Nis Content Team en Ads.
+- **0.8.0:** niche-onderzoek met Apify en een hulpmiddel dat uitschieters vindt.
+- **0.7.0:** 23 werkwijzen erbij voor strategie, verkoop en advertenties, onder meer kosten uitrekenen, testen, stoppen en opschalen.
+- **0.6.0:** Praatmonteur, Splitmonteur, Sfeervideomaker, Funnelbouwer en Leadonderzoeker toegevoegd. Het team telt nu achttien agents.
+- **0.5.0:** vier hulpmiddelen: uitschrijven, monteren, clips keuren en klaarzetten om te plaatsen.
+- **0.4.0:** tien werkwijzen erbij, onder meer voor lange opnames, cijfers, weggevers en proefreels.
+- **0.3.0:** vier advertentie-agents toegevoegd. Het team telt nu dertien agents.
+- **0.2.0:** Klantonderzoeker, Monteur, Poster en Salesagent toegevoegd. Het team telt nu negen agents.
+- **0.1.0:** eerste versie met vijf agents.

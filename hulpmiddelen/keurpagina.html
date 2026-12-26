@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clips keuren</title>
+<!-- Onderdeel van Nis Content Team en Ads. Eigendom van Nis, zie GEBRUIKSVOORWAARDEN.md. -->
+<style>
+:root{--bg:#f7f6f3;--vlak:#fff;--tekst:#22211f;--zacht:#66625b;--lijn:#d9d5cc;--ja:#1d6b45;--nee:#a3372c;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1a18;--vlak:#262522;--tekst:#f0eee9;--zacht:#b0aba1;--lijn:#45423c;--ja:#7bcba1;--nee:#f09a8e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tekst);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:32px 20px 130px}h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin:0 0 4px;overflow-wrap:anywhere}p{margin:0 0 12px}.zacht{color:var(--zacht)}
+article{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--lijn)}main>p{margin-bottom:28px}
+video{width:100%;max-height:430px;background:#000;border-radius:8px}
+button,textarea{font:inherit;color:inherit;background:var(--vlak);border:1px solid var(--lijn);border-radius:8px}
+button{padding:10px 16px;min-height:44px;cursor:pointer}textarea{width:100%;padding:10px;min-height:84px;margin-top:4px}
+:focus-visible{outline:3px solid #4a83d4;outline-offset:2px}.knoppen{display:flex;gap:8px;margin:14px 0}
+.ja[aria-pressed=true]{border:2px solid var(--ja);color:var(--ja);font-weight:600}.nee[aria-pressed=true]{border:2px solid var(--nee);color:var(--nee);font-weight:600}
+footer{position:fixed;inset:auto 0 0;background:var(--vlak);border-top:1px solid var(--lijn)}footer div{max-width:860px;margin:auto;padding:12px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between}
+#kopie{background:var(--tekst);color:var(--bg)}#uit{display:none;margin-top:24px}
+@media(max-width:620px){article{grid-template-columns:1fr}video{max-height:60vh}}
+</style></head><body><main><h1>Clips keuren</h1><p class="zacht">Kies per clip en schrijf erbij wat anders moet. Kopieer daarna je keuze en plak die in het gesprek met je team.</p><div id="lijst"></div><textarea id="uit" readonly aria-label="Jouw keuze"></textarea></main>
+<footer><div><span id="stand" aria-live="polite"></span><button id="kopie">Kopieer mijn keuze</button></div></footer>
+<script>
+const D=/*GEGEVENS*/null,sleutel='nis-keuren:'+location.pathname;let K={};try{K=JSON.parse(localStorage.getItem(sleutel))||{}}catch(e){}
+const el=(t,o={},...k)=>{const e=Object.assign(document.createElement(t),o);e.append(...k);return e};
+const bewaar=()=>{try{localStorage.setItem(sleutel,JSON.stringify(K))}catch(e){}stand()};
+const stand=()=>{const n=D.clips.filter(c=>K[c.naam]&&K[c.naam].keuze).length;document.getElementById('stand').textContent=n+' van '+D.clips.length+' gekeurd'};
+D.clips.forEach((c,i)=>{const k=K[c.naam]=K[c.naam]||{keuze:'',notitie:''};
+ const ja=el('button',{className:'ja',textContent:'Goedkeuren'}),nee=el('button',{className:'nee',textContent:'Afkeuren'});
+ const toon=()=>{ja.setAttribute('aria-pressed',k.keuze==='goed');nee.setAttribute('aria-pressed',k.keuze==='af')};
+ ja.onclick=()=>{k.keuze=k.keuze==='goed'?'':'goed';toon();bewaar()};nee.onclick=()=>{k.keuze=k.keuze==='af'?'':'af';toon();bewaar()};toon();
+ const n=el('textarea',{value:k.notitie});n.oninput=()=>{k.notitie=n.value;bewaar()};
+ document.getElementById('lijst').append(el('article',{},el('video',{src:encodeURIComponent(c.bestand),controls:true,preload:'metadata',playsInline:true}),
+  el('div',{},el('h2',{textContent:(i+1)+'. '+c.titel}),el('p',{className:'zacht',textContent:Math.round(c.duur)+' seconden, '+c.bestand}),el('p',{textContent:c.waarom}),
+  el('div',{className:'knoppen'},ja,nee),el('label',{},'Wat moet er anders?',n))))});stand();
+document.getElementById('kopie').onclick=async e=>{const b=e.currentTarget,t='Mijn keuze voor '+D.map+':\n'+D.clips.map(c=>{const k=K[c.naam];return '- '+c.naam+': '+({goed:'goedgekeurd',af:'afgekeurd'}[k.keuze]||'nog niet gekeurd')+(k.notitie.trim()?'. Notitie: '+k.notitie.trim().replace(/\s+/g,' '):'')}).join('\n');
+ try{await navigator.clipboard.writeText(t);b.textContent='Gekopieerd'}catch(x){const u=document.getElementById('uit');u.value=t;u.style.display='block';u.focus();u.select();b.textContent='Kopieer de tekst hierboven'}
+ setTimeout(()=>b.textContent='Kopieer mijn keuze',2500)};
+</script></body></html>
