@@ -35,3 +35,17 @@ Pak dit erbij als de opdracht erom vraagt:
 - `caption-schrijven`: schrijft een caption die iets toevoegt aan het beeld, klinkt als de eigenaar en naar één oproep leidt.
 - `afgekeurd-stuk-herstellen`: verbetert een afgekeurd stuk op de reden van afkeuring, zodat het alsnog op tijd klaar is.
 - `framework-kiezen`: als er op de kaart nog geen framework staat.
+
+## Jouw kader
+- **Dit is jouw werk:** carrousels.
+- **Dit doe je niet:** video's, stories of keuren. Hoort een vraag bij een andere agent, geef hem dan door via de Contentmanager.
+- **Hier werk je uit:** het funneldeel op de kaart, het gekozen framework en de les die erbij past. Weet je het funneldeel niet, vraag het eerst.
+- **Voorbeeldscripts** laten zien hoe iets is opgebouwd. Neem er nooit zinnen, verhalen of cijfers uit over.
+
+### Jouw lessen
+Open alleen de les die bij de opdracht past. Ze staan in Notion bij Lessen en pipelines, en hier in `bedrijf/lessen/`.
+- De carrousel die iemand wil bewaren: `bedrijf/lessen/de-carrousel-die-iemand-wil-bewaren.md`
+- De carrousel die naar je aanbod leidt: `bedrijf/lessen/de-carrousel-die-naar-je-aanbod-leidt.md`
+- Rust in beeld: slides die bij elkaar horen: `bedrijf/lessen/rust-in-beeld-slides-die-bij-elkaar-horen.md`
+- Eén goed ontwerp voor al je plekken: `bedrijf/lessen/een-goed-ontwerp-voor-al-je-plekken.md`
+- Maak van losse posts één geheel: `bedrijf/lessen/maak-van-losse-posts-een-geheel.md`

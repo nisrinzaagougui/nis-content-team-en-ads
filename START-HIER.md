@@ -1,71 +1,60 @@
 # Start hier
 
-Volg deze stappen van boven naar beneden. Je hoeft niets te programmeren. Doe dit op een computer, niet op je telefoon.
+> Onderdeel van Nis Content Team en Ads. Eigendom van Nis, te gebruiken volgens GEBRUIKSVOORWAARDEN.md.
 
-## Wat je krijgt
+Vijf stappen en je team staat klaar. Doe dit op een computer. Je hebt een betaald Claude-abonnement (Pro of hoger) en een Notion-account nodig.
 
-- Deze Notion-pagina. Hier zie je je planning, je onderwerpen en alle voorbeeldscripts.
-- Een map met je team. Daarin zitten de agents. De link krijg je van Nis.
-Je hebt ze allebei nodig. De map doet het werk, Notion laat het zien.
+## 📋 Stap 1. Maak je eigen kopie in Notion
 
-## Wat je nodig hebt
+Log in bij Notion in je browser en open de Notion-link die je van Nis kreeg. Klik rechtsboven op **Dupliceren** en kies je eigen werkruimte.
 
-- Een betaald Claude-abonnement (Pro of hoger).
-- De Claude-app op je computer. Je downloadt hem via claude.com/download.
-- Een Notion-account.
-- Een gratis GitHub-account, als Nis de map via GitHub deelt.
+Alles gaat in één keer mee: je planning, je advertentiebord, alle scripts en alle lessen. Werk vanaf nu alleen in je eigen kopie.
 
-## Stap 1. Kopieer deze Notion-pagina
+## 📦 Stap 2. Haal je agents op
 
-1. Log in bij Notion in je browser.
-2. Open de link die je van Nis kreeg.
-3. Klik rechtsboven op Dupliceren (in het Engels: Duplicate).
-4. Kies jouw eigen werkruimte.
-5. Je kopie staat nu links in het menu, onder Privé. Werk vanaf nu alleen in die kopie.
+1. Open https://github.com/nisrinzaagougui/nis-content-team-en-ads
+2. Klik op de groene knop **Code** en daarna op **Download ZIP**.
+3. Pak de zip uit. Op een Mac dubbelklik je erop. Op Windows klik je met rechts en kies je Alles uitpakken.
+4. Zet de uitgepakte map in Documenten en laat hem daar staan. In deze map werkt je team.
 
-**Let op:** Zie je geen knop Dupliceren? Kijk of je bent ingelogd en of je de link van Nis gebruikt. Lukt het dan nog niet, stuur Nis een bericht.
+## 📂 Stap 3. Open de map in Claude
 
-## Stap 2. Zet de map op je computer
+1. Download de Claude-app via https://claude.com/download en log in.
+2. Klik op **Code**. Je hoeft niet te programmeren. Dit is gewoon de plek waar Claude in een map kan werken.
+3. Begin een nieuw gesprek, kies **Local** en open de uitgepakte map.
 
-1. Open de link naar de map die je van Nis kreeg en download hem. Staat hij op GitHub? Accepteer dan eerst de uitnodiging in je mail, klik op de groene knop Code en kies Download ZIP.
-2. Dubbelklik op het zipbestand om het uit te pakken. Op Windows: klik met rechts en kies Alles uitpakken.
-3. Zet de uitgepakte map in Documenten. Geef hem geen andere plek als je eenmaal begonnen bent.
-4. Laat alle bestanden in de map staan, ook als je niet weet waar ze voor zijn.
+## 🤝 Stap 4. Koppel Notion en stel je team in
 
-## Stap 3. Open de map in Claude
+1. Ga naar https://claude.ai/customize/connectors, zoek Notion en klik op **Connect**. Geef alleen toegang tot jouw kopie.
+2. Ga terug naar de app, begin een nieuw gesprek in dezelfde map en typ: `stel mijn team in`
 
-1. Open de Claude-app en log in.
-2. Klik links bovenaan op Code.
-3. Kies onder het tekstvak voor Local (op je eigen computer).
-4. Klik daarnaast op de mapknop, kies Open folder en kies de uitgepakte map. Je ziet daarin onder meer START-HIER.md staan.
-5. Zet de stand op Manual als je wilt dat Claude eerst vraagt voordat er iets in je map verandert.
+Het team vraagt je daarna naar:
 
-## Stap 4. Koppel Notion aan Claude
+- **De gebruiksvoorwaarden.** Lees ze en zeg of je akkoord bent.
+- **Je klant en je aanbod.** Heb je er al iets over geschreven, sleep het erin. Heb je niets, vertel het dan gewoon.
+- **Hoe jij praat.** Geef een tekst die je zelf schreef, of een video waarin je praat.
+- **Je bewijs, je kleuren en je ritme.** Wat je nog niet weet, sla je over.
+- **Je Notion.** Plak de link van jouw eigen kopie.
+- **Onderzoek in je niche.** Met Apify kan het team zien wat er in jouw markt aanslaat. Dat is een keuze en het kan geld kosten.
 
-1. Ga in je browser naar claude.ai/customize/connectors en log in met hetzelfde account.
-2. Zoek Notion en klik op Connect.
-3. Notion vraagt waar Claude bij mag. Kies alleen de kopie die je net maakte.
-4. Ga terug naar de app en begin een nieuw gesprek in dezelfde map.
+## ✅ Stap 5. Kijk of het gelukt is
 
-## Stap 5. Stel je team in
+- [ ] Claude heeft jouw klant en aanbod samengevat en jij zei dat het klopt.
+- [ ] Claude kan een kaart uit jouw Notion-kopie voorlezen.
+- [ ] Typ je `wie zit er in mijn team`, dan noemt Claude achttien agents.
+- [ ] In de map `bedrijf` staan jouw eigen antwoorden bij klant, aanbod en stem.
 
-1. Typ: stel mijn team in
-2. Beantwoord de vragen over je klant, je aanbod en hoe jij praat. Heb je daar al documenten over, sleep ze er dan bij.
-3. Plak de link van jouw Notion-kopie als het team erom vraagt.
-4. Lees de samenvatting goed na en zeg wat niet klopt.
+Alles goed? Zet dan één onderwerp in Onderwerpen en typ: `maak content van mijn onderwerpen`
 
-## Stap 6. Maak je eerste stuk
+## 🆘 Werkt er iets niet?
 
-1. Zet een onderwerp in Onderwerpen. Een paar woorden is genoeg.
-2. Typ in Claude: maak content van mijn onderwerpen
-3. Kies de opbouw die het team voorstelt, of kies zelf iets uit Nis Viral Content.
-4. Lees het script hardop en zeg wat er niet als jij klinkt. Het team onthoudt dat.
+| Wat je ziet | Wat je doet |
+|---|---|
+| Geen knop Dupliceren | Log eerst in bij Notion en open de link van Nis opnieuw |
+| Het team stelt geen vragen | Kijk of je de uitgepakte map hebt geopend en niet het zipbestand. Typ dan nog eens: stel mijn team in |
+| Claude ziet je Notion niet | Kijk bij de koppeling of jouw kopie is aangevinkt en begin een nieuw gesprek |
+| De agents ontbreken | Download de zip opnieuw en laat alle bestanden in de map staan |
+| Een knop heet anders | Sleep een schermafbeelding in Claude en vraag waar je moet klikken |
+| Je weet niet wat je moet doen | Typ: wat moet ik nu doen? |
 
-## Loop je vast?
-
-- Claude ziet je Notion niet: kijk of je de kopie hebt gedeeld en begin een nieuw gesprek.
-- Het team begint niet met vragen: kijk of je de goede map hebt geopend en typ opnieuw: stel mijn team in.
-- Een knop heet anders: apps veranderen soms. Maak een schermafbeelding, sleep die in Claude en vraag waar je moet klikken.
-- Je weet niet wat je moet doen: typ: wat moet ik nu doen?
-
-**Let op:** Er gaat niets online en er wordt niets uitgegeven zonder jouw ja. Geef nooit wachtwoorden of sleutels in een gesprek.
+Er gaat niets online en er wordt niets uitgegeven zonder jouw ja. Geef nooit wachtwoorden of sleutels in een gesprek.

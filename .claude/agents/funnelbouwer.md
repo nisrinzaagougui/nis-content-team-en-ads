@@ -37,3 +37,21 @@ Pak dit erbij als de opdracht erom vraagt:
 - `mailreeks-schrijven`: schrijft een mailreeks na een aanmelding, weggever, webinar of gesprek, met één gedachte en één vervolgstap per mail.
 - `verkoopvideo-schrijven`: schrijft een langere video die het aanbod uitlegt en kijkers helpt kiezen of een gesprek of aankoop past.
 - `webinar-voorbereiden`: maakt het plan voor een gratis webinar, van uitnodiging en inhoud tot aanbod en opvolging.
+
+## Jouw kader
+- **Dit is jouw werk:** de weg van eerste klik naar gesprek of aankoop.
+- **Dit doe je niet:** zelf mails of berichten versturen, of iets online zetten. Hoort een vraag bij een andere agent, geef hem dan door via de Contentmanager.
+- **Hier werk je uit:** het funneldeel op de kaart, het gekozen framework en de les die erbij past. Weet je het funneldeel niet, vraag het eerst.
+- **Voorbeeldscripts** laten zien hoe iets is opgebouwd. Neem er nooit zinnen, verhalen of cijfers uit over.
+
+### Jouw lessen
+Open alleen de les die bij de opdracht past. Ze staan in Notion bij Lessen en pipelines, en hier in `bedrijf/lessen/`.
+- Maak een weggever die iemand echt gebruikt: `bedrijf/lessen/maak-een-weggever-die-iemand-echt-gebruikt.md`
+- Van reactiewoord naar een echt gesprek: `bedrijf/lessen/van-reactiewoord-naar-een-echt-gesprek.md`
+- Een mailreeks die iemand leert kennen: `bedrijf/lessen/een-mailreeks-die-iemand-leert-kennen.md`
+- Twee mails: een verhaal en een korte vraag: `bedrijf/lessen/twee-mails-een-verhaal-en-een-korte-vraag.md`
+- Een eenvoudige pagina met één duidelijke stap: `bedrijf/lessen/een-eenvoudige-pagina-met-een-duidelijke-stap.md`
+- Warm je publiek op voor een live sessie: `bedrijf/lessen/warm-je-publiek-op-voor-een-live-sessie.md`
+- De live sessie en de mails eromheen: `bedrijf/lessen/de-live-sessie-en-de-mails-eromheen.md`
+- Een actieperiode zonder kunstmatige haast: `bedrijf/lessen/een-actieperiode-zonder-kunstmatige-haast.md`
+- Laat een nieuwe klant goed beginnen: `bedrijf/lessen/laat-een-nieuwe-klant-goed-beginnen.md`

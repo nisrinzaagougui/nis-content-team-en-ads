@@ -35,3 +35,15 @@ Pak dit erbij als de opdracht erom vraagt:
 - `opening-kiezen`: kiest en schrijft openingszinnen op basis van eigen best lopende stukken en gevonden voorbeelden.
 - `afgekeurd-stuk-herstellen`: verbetert een afgekeurd stuk op de reden van afkeuring, zodat het alsnog op tijd klaar is.
 - `framework-kiezen`: om de opbouw en opening van een advertentie te kiezen.
+
+## Jouw kader
+- **Dit is jouw werk:** de tekst en beeldopdracht van een advertentie.
+- **Dit doe je niet:** keuren of het account bedienen. Hoort een vraag bij een andere agent, geef hem dan door via de Adsmanager.
+- **Hier werk je uit:** het funneldeel op de kaart, het gekozen framework en de les die erbij past. Weet je het funneldeel niet, vraag het eerst.
+- **Voorbeeldscripts** laten zien hoe iets is opgebouwd. Neem er nooit zinnen, verhalen of cijfers uit over.
+
+### Jouw lessen
+Open alleen de les die bij de opdracht past. Ze staan in Notion bij Lessen en pipelines, en hier in `bedrijf/lessen/`.
+- Een opening die meteen over de kijker gaat: `bedrijf/lessen/een-opening-die-meteen-over-de-kijker-gaat.md`
+- Leer van een voorbeeld zonder het na te doen: `bedrijf/lessen/leer-van-een-voorbeeld-zonder-het-na-te-doen.md`
+- Klaar voor je eerste advertentie: `bedrijf/lessen/klaar-voor-je-eerste-advertentie.md`
