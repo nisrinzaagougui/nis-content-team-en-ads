@@ -1,6 +1,6 @@
 ---
-name: team-instellen
-description: "Stelt het contentteam in voor een nieuwe gebruiker: klant, aanbod, stem, huisstijl, bewijs en Notion. Gebruik dit bij 'stel mijn team in', 'stel mijn advertenties in' of als instellingen.md op Klaar: nee staat."
+name: nis-setup
+description: "Stelt het contentteam in voor een nieuwe gebruiker: klant, aanbod, stem, huisstijl, bewijs en Notion. Gebruik dit bij '/nis-setup', 'stel mijn team in', 'stel mijn advertenties in' of als instellingen.md op Klaar: nee staat."
 ---
 
 > Onderdeel van Nis Content Team en Ads. Eigendom van Nis, te gebruiken volgens GEBRUIKSVOORWAARDEN.md.

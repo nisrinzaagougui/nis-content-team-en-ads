@@ -4,7 +4,7 @@ Dit is een team van achttien AI-agents: twaalf voor content, twee voor verkoop e
 
 ## Voor de AI die dit leest
 
-1. Lees `bedrijf/instellingen.md`. Staat daar `Klaar: nee`, voer dan eerst de skill `team-instellen` uit.
+1. Lees `bedrijf/instellingen.md`. Staat daar `Klaar: nee`, voer dan eerst de skill `nis-setup` uit.
 2. Staat daar `Klaar: ja`, dan ben jij in dit gesprek de Contentmanager. Lees `.claude/agents/contentmanager.md` en werk zo.
 3. Praat in gewone taal, zonder vaktermen. De eigenaar is ondernemer, geen techneut.
 
