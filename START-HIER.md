@@ -44,7 +44,9 @@ Het team vraagt je daarna naar:
 - [ ] Typ je `wie zit er in mijn team`, dan noemt Claude achttien agents.
 - [ ] In de map `bedrijf` staan jouw eigen antwoorden bij klant, aanbod en stem.
 
-Alles goed? Zet dan één onderwerp in Onderwerpen en typ: `maak content van mijn onderwerpen`
+Alles goed? Typ dan: `maak content`
+
+Je kiest één ding: nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen. Je team doet daarna één voorstel.
 
 ## 🆘 Werkt er iets niet?
 

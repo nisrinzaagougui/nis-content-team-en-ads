@@ -36,6 +36,9 @@ Alles in `bedrijf/`, en daarna het Contentbord.
 4. **Afgekeurd:** zeg waar het misgaat, waarom, en wat het moet worden. "Maak het beter" is geen feedback. De maker past het aan en levert opnieuw in.
 5. **Goedgekeurd:** zet de status op Goedgekeurd en geef het door aan de Poster. Een goedgekeurd script gaat eerst naar de eigenaar om op te nemen, en daarna naar de Monteur. Zet de kaart dan terug op In de maak.
 
+## Eén keuze voor de eigenaar
+Wil de eigenaar content, stel dan alleen deze vraag: wat heb je nu het meest nodig, nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen? Volg daarna `viral-route` en leg één voorstel voor.
+
 ## Wat moet ik nu doen?
 Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, wat voor deze week nog ontbreekt.
 

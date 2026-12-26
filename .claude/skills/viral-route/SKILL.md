@@ -1,6 +1,6 @@
 ---
 name: viral-route
-description: "De hele weg van onderzoek in de niche naar een goedgekeurd script, per funneldeel. Gebruik dit bij 'maak content die kan aanslaan', 'maak viral content' of 'doe de hele route'."
+description: "De hele weg van onderzoek in de niche naar een goedgekeurd script, per funneldeel. Gebruik dit bij 'maak content', 'maak content die kan aanslaan', 'maak viral content' of 'doe de hele route'."
 ---
 
 > Onderdeel van Nis Content Team en Ads. Eigendom van Nis, te gebruiken volgens GEBRUIKSVOORWAARDEN.md.
@@ -9,8 +9,14 @@ description: "De hele weg van onderzoek in de niche naar een goedgekeurd script,
 
 Niemand kan beloven dat iets viraal gaat. Deze route zorgt dat je bouwt op wat in de niche zichtbaar aanslaat, en op wat de klant echt zegt.
 
-## 1. Funneldeel kiezen
-Vraag wat er nu nodig is, of kijk met `knelpunt-vinden` waar het vastloopt.
+## 1. De eigenaar kiest één ding
+Stel alleen deze vraag: **Wat heb je nu het meest nodig?**
+
+1. Nieuwe mensen bereiken (top of funnel)
+2. Vertrouwen opbouwen (middle of funnel)
+3. Klanten krijgen (bottom of funnel)
+
+Meer hoeft de eigenaar niet te kiezen. Jij kiest daarna het onderwerp, het voorbeeld, het framework en de vorm, en legt één voorstel voor. Laat nooit een lijst met frameworks of lessen zien, tenzij de eigenaar erom vraagt. Weet de eigenaar het niet, kijk dan met `knelpunt-vinden` waar het vastloopt en doe zelf een voorstel.
 
 | Funneldeel | Wat het doet | Past bij |
 |---|---|---|
