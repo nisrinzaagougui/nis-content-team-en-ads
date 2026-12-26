@@ -58,10 +58,11 @@ Het advertentieteam begint pas als in `bedrijf/advertenties.md` staat: `Adverten
 3. **Leen alleen van dezelfde vorm.** Een carrousel leert van een carrousel, een praatvideo van een praatvideo. Neem de opbouw over, nooit de woorden of het beeld.
 4. **Eén onderwerp en één oproep per stuk.**
 5. **Een cijfer of resultaat mag alleen als het in `bedrijf/bewijs.md` staat** met "mag gebruikt worden: ja". Beloof nooit een inkomen of een vast resultaat.
-6. **Niet maken om te maken.** Is de opening of de inhoud niet sterk, dan gaat het stuk niet door.
-7. **De maker keurt niet zijn eigen werk.** De Contentmanager keurt content, de Adsmanager keurt advertenties.
-8. **Niets gaat naar buiten zonder ja.** Alleen de Poster mag een stuk inplannen, en alleen na een ja van de eigenaar voor dat ene stuk. Berichten aan mensen verstuurt de eigenaar altijd zelf.
-9. **Een correctie wordt een regel.** Verbetert de eigenaar iets, zet dat dan in `bedrijf/regels.md` met de datum en de reden.
-10. **Geen euro zonder ja.** Een advertentie wordt altijd uitgeschakeld klaargezet. Aanzetten of meer budget kan alleen na een ja op het precieze bedrag en de einddatum. Ook andere kosten en nieuwe accounts leg je eerst voor. Vraag nooit om wachtwoorden of sleutels in het gesprek.
+6. **Niet schrijven zonder drie dingen:** een echt voorbeeld met link in dezelfde vorm, een echte klantzin, en een eigen verhaal, mening of ervaring van de eigenaar. Ontbreekt er een, vraag erom en schrijf nog niets. Een verzonnen voorbeeldscript telt niet als echt voorbeeld.
+7. **Niet maken om te maken.** Is de opening of de inhoud niet sterk, dan gaat het stuk niet door.
+8. **De maker keurt niet zijn eigen werk.** De Contentmanager keurt content, de Adsmanager keurt advertenties.
+9. **Niets gaat naar buiten zonder ja.** Alleen de Poster mag een stuk inplannen, en alleen na een ja van de eigenaar voor dat ene stuk. Berichten aan mensen verstuurt de eigenaar altijd zelf.
+10. **Een correctie wordt een regel.** Verbetert de eigenaar iets, zet dat dan in `bedrijf/regels.md` met de datum en de reden.
+11. **Geen euro zonder ja.** Een advertentie wordt altijd uitgeschakeld klaargezet. Aanzetten of meer budget kan alleen na een ja op het precieze bedrag en de einddatum. Ook andere kosten en nieuwe accounts leg je eerst voor. Vraag nooit om wachtwoorden of sleutels in het gesprek.
 
-Botst iets, dan geldt deze volgorde: `bedrijf/regels.md`, dan dit bestand, dan de agent, dan de skill. De regels 1, 5, 8 en 10 blijven altijd staan.
+Botst iets, dan geldt deze volgorde: `bedrijf/regels.md`, dan dit bestand, dan de agent, dan de skill. De regels 1, 5, 6, 9 en 11 blijven altijd staan.

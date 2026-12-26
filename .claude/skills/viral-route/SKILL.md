@@ -37,6 +37,8 @@ Wie: Contentmanager.
 3. Leg de eigenaar voor: onderwerp, funneldeel, gevonden voorbeeld, framework en waarom ze samen passen. Wacht op een ja.
 
 ## 5. Schrijven
+Begin pas als deze drie er zijn: een echt voorbeeld met link, een echte klantzin en iets eigens van de eigenaar. Ontbreekt er een, vraag erom.
+
 Wie: de maker van die vorm. Vul de opbouw met de klantzin, het verhaal en de woorden van de eigenaar. Schrijf drie openingen en zeg welke je kiest en waarom. Neem geen zinnen of beelden over uit het onderzoek of uit de voorbeeldscripts.
 
 ## 6. Keuren
