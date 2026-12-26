@@ -6,7 +6,7 @@ Achttien AI-agents die je klant onderzoeken, je content plannen, maken, keuren e
 
 Open `START-HIER.md`. Daar staat stap voor stap hoe je Notion kopieert, waar je de map zet, waar je klikt en hoe je je eerste stuk maakt.
 
-Heb je dat al gedaan? Typ dan: **stel mijn team in**
+Heb je dat al gedaan? Typ dan: **/nis-setup**
 
 ## Wat je daarna kunt typen
 

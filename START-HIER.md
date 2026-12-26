@@ -26,7 +26,7 @@ Alles gaat in één keer mee: je planning, je advertentiebord, alle scripts en a
 ## 🤝 Stap 4. Koppel Notion en stel je team in
 
 1. Ga naar https://claude.ai/customize/connectors, zoek Notion en klik op **Connect**. Geef alleen toegang tot jouw kopie.
-2. Ga terug naar de app, begin een nieuw gesprek in dezelfde map en typ: `stel mijn team in`
+2. Ga terug naar de app, begin een nieuw gesprek in dezelfde map en typ: `/nis-setup`
 
 Het team vraagt je daarna naar:
 
@@ -53,7 +53,7 @@ Je kiest één ding: nieuwe mensen bereiken, vertrouwen opbouwen of klanten krij
 | Wat je ziet | Wat je doet |
 |---|---|
 | Geen knop Dupliceren | Log eerst in bij Notion en open de link van Nis opnieuw |
-| Het team stelt geen vragen | Kijk of je de uitgepakte map hebt geopend en niet het zipbestand. Typ dan nog eens: stel mijn team in |
+| Het team stelt geen vragen | Kijk of je de uitgepakte map hebt geopend en niet het zipbestand. Typ dan: stel mijn team in |
 | Claude ziet je Notion niet | Kijk bij de koppeling of jouw kopie is aangevinkt en begin een nieuw gesprek |
 | De agents ontbreken | Download de zip opnieuw en laat alle bestanden in de map staan |
 | Een knop heet anders | Sleep een schermafbeelding in Claude en vraag waar je moet klikken |
