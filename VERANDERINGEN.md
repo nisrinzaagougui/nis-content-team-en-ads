@@ -1,5 +1,6 @@
 # Veranderingen
 
+- **1.1.2 (concept):** één vaste weg om te beginnen. Het instellen telt mee en kan verder waar je stopte. De lijst met opdrachten begint met drie. Zes snelkoppelingen die met `/nis` beginnen.
 - **1.1.1 (concept):** de gebruiksvoorwaarden zijn af.
 - **1.1.0 (concept):** 24 kaarten met opbouw, invulvorm en echte openbare voorbeelden met link. Klantgids en aanbodgids in Notion. Kalender en bord op het Contentbord. De lessen staan nu alleen in de map. Nieuwe lijst met 150 hooks.
 - **1.0.0 (concept):** START-HIER met uitleg om te kopiëren. Nis Viral Content met 60 frameworks en 83 lessen, elk met voorbeelden, ingedeeld in top, middle en bottom of funnel. Nieuwe route van niche-onderzoek naar script: `viral-route`.

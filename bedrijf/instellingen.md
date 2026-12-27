@@ -1,6 +1,7 @@
 # Instellingen
 
 Klaar: nee
+Setup gebleven bij:
 Naam van de eigenaar:
 Bedrijf:
 Aanspreekvorm (je of u):

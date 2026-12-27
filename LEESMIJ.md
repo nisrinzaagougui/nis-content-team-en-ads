@@ -8,21 +8,42 @@ Open `START-HIER.md`. Daar staat stap voor stap hoe je Notion kopieert, waar je 
 
 Heb je dat al gedaan? Typ dan: **/nis-setup**
 
-## Wat je daarna kunt typen
+## Drie dingen om te onthouden
+
+1. **Maak content.** Je kiest één ding: nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen. Je team doet daarna één voorstel.
+2. **Ik heb opgenomen.** Typ dit na het filmen. Je team helpt je verder met de video.
+3. **Wat moet ik nu doen?** Typ dit als je het even niet weet.
+
+Meer heb je in het begin niet nodig.
+
+## Liever een snelkoppeling?
+
+Typ `/nis` en kies uit de lijst:
+
+| Snelkoppeling | Wat het doet |
+|---|---|
+| `/nis-setup` | Je team instellen |
+| `/nis-content` | Content laten maken |
+| `/nis-week` | Je weekplan maken |
+| `/nis-opgenomen` | Verder met je opname |
+| `/nis-ads` | Beginnen met advertenties |
+| `/nis-help` | Zien wat je nu het beste kunt doen |
+
+## Voor later
+
+Ben je gewend aan je team? Dan kun je ook dit typen:
 
 - **Maak mijn weekplan**
 - **Zoek voorbeelden over [onderwerp]**
 - **Schrijf een script over [onderwerp]**
 - **Maak een carrousel over [onderwerp]**
 - **Maak een story voor vandaag**
-- **Maak content van mijn onderwerpen**
 - **Onderzoek mijn niche**
 - **Doe klantonderzoek over [vraag]**
 - **Monteer deze opname**
 - **Keur dit stuk**
 - **Zet dit klaar om te plaatsen**
 - **Wat antwoord ik op dit bericht?**
-- **Ik heb opgenomen**
 - **Haal clips uit deze lange opname**
 - **Waarom werkt deze video?**
 - **Wat werkt er bij mij?**
@@ -36,7 +57,6 @@ Heb je dat al gedaan? Typ dan: **/nis-setup**
 - **Schrijf een mailreeks**
 - **Zoek deze lead uit voor mijn gesprek**
 - **Test een andere opening van deze reel**
-- **Wat moet ik nu doen?**
 
 ## Advertenties
 

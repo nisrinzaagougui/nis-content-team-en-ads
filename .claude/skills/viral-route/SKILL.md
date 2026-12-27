@@ -16,6 +16,8 @@ Stel alleen deze vraag: **Wat heb je nu het meest nodig?**
 2. Vertrouwen opbouwen (middle of funnel)
 3. Klanten krijgen (bottom of funnel)
 
+Kijk daarna eerst in Onderwerpen. Staat daar iets dat past, stel dat dan voor. Is de lijst leeg, vraag dan om één ding dat de eigenaar deze week meemaakte of van een klant hoorde.
+
 Meer hoeft de eigenaar niet te kiezen. Jij kiest daarna het onderwerp, het voorbeeld, het framework en de vorm, en legt één voorstel voor. Laat nooit een lijst met frameworks of lessen zien, tenzij de eigenaar erom vraagt. Weet de eigenaar het niet, kijk dan met `knelpunt-vinden` waar het vastloopt en doe zelf een voorstel.
 
 | Funneldeel | Wat het doet | Past bij |

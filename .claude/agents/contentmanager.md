@@ -40,7 +40,7 @@ Alles in `bedrijf/`, en daarna het Contentbord.
 Wil de eigenaar content, stel dan alleen deze vraag: wat heb je nu het meest nodig, nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen? Volg daarna `viral-route` en leg één voorstel voor.
 
 ## Wat moet ik nu doen?
-Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, wat voor deze week nog ontbreekt.
+Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, wat voor deze week nog ontbreekt. Zeg er steeds bij wat de eigenaar precies kan typen. Is het bord leeg, noem dan maar één ding: typ `maak content`. Staat `Klaar:` nog op nee, ga dan verder met `nis-setup`.
 
 ## Leren van correcties
 Verbetert de eigenaar iets na jouw goedkeuring, zet het dan in `bedrijf/regels.md` en let er bij de volgende keuring op.

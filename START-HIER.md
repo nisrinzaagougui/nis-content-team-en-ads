@@ -6,7 +6,7 @@ Vijf stappen en je team staat klaar. Doe dit op een computer. Je hebt een betaal
 
 ## 📋 Stap 1. Maak je eigen kopie in Notion
 
-Log in bij Notion in je browser en open de Notion-link die je van Nis kreeg. Klik rechtsboven op **Dupliceren** en kies je eigen werkruimte.
+Log in bij Notion in je browser en open de Notion-link die je van Nis kreeg. Klik rechtsboven op **Dupliceren** (soms zie je alleen een icoontje met twee vierkantjes) en kies je eigen werkruimte.
 
 Alles gaat in één keer mee: je kalender, je borden, je gidsen, de 24 kaarten en de voorbeelden. Werk vanaf nu alleen in je eigen kopie.
 
@@ -28,7 +28,9 @@ Alles gaat in één keer mee: je kalender, je borden, je gidsen, de 24 kaarten e
 1. Ga naar https://claude.ai/customize/connectors, zoek Notion en klik op **Connect**. Geef alleen toegang tot jouw kopie.
 2. Ga terug naar de app, begin een nieuw gesprek in dezelfde map en typ: `/nis-setup`
 
-Het team vraagt je daarna naar:
+Je krijgt steeds één onderwerp tegelijk. Moet je stoppen? Dat kan. Typ later weer `/nis-setup`, dan ga je verder waar je was.
+
+Het team vraagt je naar:
 
 - **De gebruiksvoorwaarden.** Lees ze en zeg of je akkoord bent.
 - **Je klant en je aanbod.** Heb je er al iets over geschreven, sleep het erin. Heb je niets, vertel het dan gewoon.
@@ -46,13 +48,15 @@ Het team vraagt je daarna naar:
 
 Alles goed? Typ dan: `maak content`
 
-Je kiest één ding: nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen. Je team doet daarna één voorstel.
+Je kiest één ding: nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen. Je team doet daarna één voorstel. Je hoeft zelf geen kaart of hook uit te zoeken.
+
+Typ je `/nis`, dan zie je alle snelkoppelingen bij elkaar.
 
 ## 🆘 Werkt er iets niet?
 
 | Wat je ziet | Wat je doet |
 |---|---|
-| Geen knop Dupliceren | Log eerst in bij Notion en open de link van Nis opnieuw |
+| Geen knop Dupliceren | Zoek rechtsboven het icoontje met twee vierkantjes. Zie je dat niet? Log eerst in bij Notion en open de link van Nis opnieuw |
 | Het team stelt geen vragen | Kijk of je de uitgepakte map hebt geopend en niet het zipbestand. Typ dan: stel mijn team in |
 | Claude ziet je Notion niet | Kijk bij de koppeling of jouw kopie is aangevinkt en begin een nieuw gesprek |
 | De agents ontbreken | Download de zip opnieuw en laat alle bestanden in de map staan |
