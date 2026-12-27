@@ -8,7 +8,7 @@ Vijf stappen en je team staat klaar. Doe dit op een computer. Je hebt een betaal
 
 Log in bij Notion in je browser en open de Notion-link die je van Nis kreeg. Klik rechtsboven op **Dupliceren** en kies je eigen werkruimte.
 
-Alles gaat in één keer mee: je planning, je advertentiebord, alle scripts en alle lessen. Werk vanaf nu alleen in je eigen kopie.
+Alles gaat in één keer mee: je kalender, je borden, je gidsen, de 24 kaarten en de voorbeelden. Werk vanaf nu alleen in je eigen kopie.
 
 ## 📦 Stap 2. Haal je agents op
 

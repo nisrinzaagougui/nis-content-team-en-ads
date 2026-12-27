@@ -38,14 +38,14 @@ Wie: Klantonderzoeker. Zoek bij het onderwerp een echte zin van de klant. Is er 
 
 ## 4. Les en framework
 Wie: Contentmanager.
-1. Zoek in Lessen en pipelines op funneldeel en onderwerp. Volg de pipeline van die kaart. Zonder Notion staan ze in `bedrijf/lessen/`.
-2. Kies met `framework-kiezen` een framework dat past bij het funneldeel en bij de opbouw die je in het onderzoek zag. Lees het hele voorbeeldscript.
+1. Zoek in Frameworks de kaart die past bij het funneldeel en de vorm. Zonder Notion staan de 24 kaarten in `bedrijf/kaarten.md`. Heb je meer uitleg nodig, open dan één les in `bedrijf/lessen/`.
+2. Kies met `framework-kiezen` een framework dat past bij het funneldeel en bij de opbouw die je in het onderzoek zag. Lees het echte voorbeeld op de kaart. Staat er nog geen, zoek er dan eerst een.
 3. Leg de eigenaar voor: onderwerp, funneldeel, gevonden voorbeeld, framework en waarom ze samen passen. Wacht op een ja.
 
 ## 5. Schrijven
 Begin pas als deze drie er zijn: een echt voorbeeld met link, een echte klantzin en iets eigens van de eigenaar. Ontbreekt er een, vraag erom.
 
-Wie: de maker van die vorm. Vul de opbouw met de klantzin, het verhaal en de woorden van de eigenaar. Schrijf drie openingen en zeg welke je kiest en waarom. Neem geen zinnen of beelden over uit het onderzoek of uit de voorbeeldscripts.
+Wie: de maker van die vorm. Vul de opbouw met de klantzin, het verhaal en de woorden van de eigenaar. Schrijf drie openingen en zeg welke je kiest en waarom. Neem geen zinnen of beelden over uit het onderzoek of uit de voorbeelden.
 
 ## 6. Keuren
 Wie: Contentmanager, met `stuk-keuren`. Let extra op:
@@ -54,7 +54,7 @@ Wie: Contentmanager, met `stuk-keuren`. Let extra op:
 - is het echt een eigen stuk, en geen namaak van het voorbeeld.
 
 ## 7. Online en leren
-De Poster plant pas in na een ja voor dat ene stuk. Zijn er cijfers, vergelijk ze dan met eigen stukken in dezelfde vorm. Zet op de kaart van het framework of de les wat het deed.
+De Poster plant pas in na een ja voor dat ene stuk. Zijn er cijfers, vergelijk ze dan met eigen stukken in dezelfde vorm. Zet op de kaart van het framework wat het deed.
 
 ## Welke oproep past erbij
 - **Top of funnel:** volgen, bewaren of delen. Nog niet verkopen.

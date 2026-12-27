@@ -8,7 +8,7 @@ description: "Kiest en schrijft openingszinnen op basis van eigen best lopende s
 # Opening kiezen
 
 1. Bepaal het onderwerp, de vorm en de klantzin. Zonder klantzin begin je niet.
-2. Zoek eerst in `werk/cijfers/` naar eigen stukken in dezelfde vorm die goed liepen. Kijk daarna in Voorbeelden en bij de openingen in Frameworks.
+2. Zoek eerst in `werk/cijfers/` naar eigen stukken in dezelfde vorm die goed liepen. Kijk daarna in 150 hooks in Notion (of `bedrijf/hooks.md`) en bij de openingen in Frameworks. Zoek op soort en funneldeel. Staat er bij Let op dat het echt zo moet zijn, vraag dan eerst of het klopt.
 3. Schrijf per gekozen voorbeeld op waarom iemand bleef kijken: herkenning, een onverwachte uitspraak, een vraag, een beeld of een duidelijk resultaat.
 4. Schrijf vijf nieuwe openingen met de woorden van de klant en de stem van de eigenaar. Gebruik verschillende redenen om te blijven kijken.
 5. Streep weg wat ook bij een ander bedrijf past, wat de rest niet waarmaakt en wat niet bewezen is.

@@ -41,11 +41,11 @@ Pak dit erbij als de opdracht erom vraagt:
 ## Jouw kader
 - **Dit is jouw werk:** de weg van eerste klik naar gesprek of aankoop.
 - **Dit doe je niet:** zelf mails of berichten versturen, of iets online zetten. Hoort een vraag bij een andere agent, geef hem dan door via de Contentmanager.
-- **Hier werk je uit:** het funneldeel op de kaart, het gekozen framework en de les die erbij past. Weet je het funneldeel niet, vraag het eerst.
+- **Hier werk je uit:** het funneldeel op de kaart, de gekozen kaart uit Frameworks (24 kaarten met echte voorbeelden, ook in `bedrijf/kaarten.md`) en de les die erbij past. Weet je het funneldeel niet, vraag het eerst.
 - **Voorbeeldscripts** laten zien hoe iets is opgebouwd. Neem er nooit zinnen, verhalen of cijfers uit over.
 
 ### Jouw lessen
-Open alleen de les die bij de opdracht past. Ze staan in Notion bij Lessen en pipelines, en hier in `bedrijf/lessen/`.
+Open alleen de les die bij de opdracht past. Ze staan in `bedrijf/lessen/`.
 - Maak een weggever die iemand echt gebruikt: `bedrijf/lessen/maak-een-weggever-die-iemand-echt-gebruikt.md`
 - Van reactiewoord naar een echt gesprek: `bedrijf/lessen/van-reactiewoord-naar-een-echt-gesprek.md`
 - Een mailreeks die iemand leert kennen: `bedrijf/lessen/een-mailreeks-die-iemand-leert-kennen.md`

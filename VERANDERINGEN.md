@@ -1,5 +1,6 @@
 # Veranderingen
 
+- **1.1.0 (concept):** 24 kaarten met opbouw, invulvorm en echte openbare voorbeelden met link. Klantgids en aanbodgids in Notion. Kalender en bord op het Contentbord. De lessen staan nu alleen in de map. Nieuwe lijst met 150 hooks.
 - **1.0.0 (concept):** START-HIER met uitleg om te kopiëren. Nis Viral Content met 60 frameworks en 83 lessen, elk met voorbeelden, ingedeeld in top, middle en bottom of funnel. Nieuwe route van niche-onderzoek naar script: `viral-route`.
 - **0.9.0:** Onderwerpen en 29 frameworks, gekoppeld aan het Contentbord. Nieuwe naam: Nis Content Team en Ads.
 - **0.8.0:** niche-onderzoek met Apify en een hulpmiddel dat uitschieters vindt.

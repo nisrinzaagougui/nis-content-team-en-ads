@@ -47,8 +47,12 @@ Het advertentieteam begint pas als in `bedrijf/advertenties.md` staat: `Adverten
 | Hulpmiddelen om uitschieters te vinden, uit te schrijven, te monteren, te keuren en klaar te zetten | `hulpmiddelen/` |
 | De planning | het Contentbord in Notion, of `werk/bord.md` als Notion niet gekoppeld is |
 | Onderwerpen waar content van gemaakt wordt | Onderwerpen in Notion, of `werk/onderwerpen.md` |
-| Vaste opbouwen voor openingen, video's, carrousels, stories, captions en advertenties | Frameworks op de pagina Nis Viral Content in Notion, met hele voorbeeldscripts, of `bedrijf/frameworks.md` |
-| Lessen met pipeline en voorbeelden, per funneldeel | Lessen en pipelines op de pagina Nis Viral Content in Notion, of `bedrijf/lessen/` |
+| De 24 kaarten met opbouw en echte voorbeelden. Begin altijd hier | Frameworks op de pagina Nis Viral Content in Notion, of `bedrijf/kaarten.md` |
+| Extra opbouwen, als geen kaart past. De scripts daarin zijn verzonnen | `bedrijf/frameworks.md` |
+| Echte posts en advertenties met link, hook en opbouw | Voorbeelden en hooks op de pagina Nis Viral Content in Notion |
+| 150 hooks: 125 invulzinnen en 25 echte voorbeelden | 150 hooks op de pagina Nis Viral Content in Notion, of `bedrijf/hooks.md` |
+| Klantgids en aanbodgids | Jouw gidsen in Notion, en `bedrijf/klant.md` en `bedrijf/aanbod.md` |
+| Lessen met stappen, per funneldeel | `bedrijf/lessen/` |
 | Advertenties | het Advertentiebord in Notion, of `werk/advertenties/bord.md` |
 
 ## Vaste regels voor elke agent
