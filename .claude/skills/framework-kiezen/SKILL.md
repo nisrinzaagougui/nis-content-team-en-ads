@@ -31,4 +31,4 @@ De weg is altijd: **Onderwerp > Framework > Contentbord**. In Notion zijn dat dr
 ## 4. Leren
 1. Staat het stuk online en zijn er cijfers, vergelijk het dan met eigen stukken in dezelfde vorm.
 2. Doet een framework het meerdere keren beter dan gewoon, stel dan "Werkt bij mij" voor. Blijft het meerdere keren achter, stel dan "Niet meer gebruiken" voor. Eén stuk is te weinig om te oordelen.
-3. Vind je een goed voorbeeld, zet het dan in Voorbeelden en hooks met link, hook en opbouw, en koppel het aan de kaart. Vind je bij `stuk-ontleden` of `niche-onderzoeken` een opbouw die nog ontbreekt, schrijf die dan in eigen woorden op als nieuw framework, met de link als bron en de stand Nog testen.
+3. Vind je een goed voorbeeld, zet het dan op het bord met `vondsten-bewaren`. Wil de eigenaar het vast bij een kaart houden, zet het dan na een ja ook in Voorbeelden en hooks met link, hook en opbouw, en koppel het aan de kaart. Vind je bij `stuk-ontleden` of `niche-onderzoeken` een opbouw die nog ontbreekt, schrijf die dan in eigen woorden op als nieuw framework, met de link als bron en de stand Nog testen.

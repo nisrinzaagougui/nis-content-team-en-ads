@@ -13,4 +13,4 @@ description: "Legt uit waarom een video, carrousel of story werkt, met opening, 
 4. Schrijf apart op wat je zeker ziet en wat je vermoedt. Waarom iets werkte is altijd een vermoeden.
 5. Sluit af met: dit kunnen we gebruiken, dit past niet bij ons, en dit gaan we testen.
 
-Zet een bruikbaar stuk in Voorbeelden. Neem alleen de opbouw mee, nooit de tekst.
+Is het een stuk van iemand anders en is het bruikbaar, zet het dan op het bord met `vondsten-bewaren`. Neem alleen de opbouw mee, nooit de tekst.

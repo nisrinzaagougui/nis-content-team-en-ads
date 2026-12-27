@@ -49,7 +49,8 @@ Het advertentieteam begint pas als in `bedrijf/advertenties.md` staat: `Adverten
 | Onderwerpen waar content van gemaakt wordt | Onderwerpen in Notion, of `werk/onderwerpen.md` |
 | De 24 kaarten met opbouw en echte voorbeelden. Begin altijd hier | Frameworks op de pagina Nis Viral Content in Notion, of `bedrijf/kaarten.md` |
 | Extra opbouwen, als geen kaart past. De scripts daarin zijn verzonnen | `bedrijf/frameworks.md` |
-| Echte posts en advertenties met link, hook en opbouw | Voorbeelden en hooks op de pagina Nis Viral Content in Notion |
+| Nieuwe vondsten: posts en advertenties van anderen. Komen er vanzelf op na elk onderzoek, met `vondsten-bewaren` | Vondsten in Notion, of `werk/vondsten.md` |
+| Gekozen posts en advertenties met link, hook en opbouw | Voorbeelden en hooks op de pagina Nis Viral Content in Notion |
 | 150 hooks: 125 invulzinnen en 25 echte voorbeelden | 150 hooks op de pagina Nis Viral Content in Notion, of `bedrijf/hooks.md` |
 | Klantgids en aanbodgids | Jouw gidsen in Notion, en `bedrijf/klant.md` en `bedrijf/aanbod.md` |
 | Lessen met stappen, per funneldeel | `bedrijf/lessen/` |

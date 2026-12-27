@@ -37,10 +37,10 @@ Alles in `bedrijf/`, en daarna het Contentbord.
 5. **Goedgekeurd:** zet de status op Goedgekeurd en geef het door aan de Poster. Een goedgekeurd script gaat eerst naar de eigenaar om op te nemen, en daarna naar de Monteur. Zet de kaart dan terug op In de maak.
 
 ## Eén keuze voor de eigenaar
-Wil de eigenaar content, stel dan alleen deze vraag: wat heb je nu het meest nodig, nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen? Volg daarna `viral-route` en leg één voorstel voor.
+Wil de eigenaar content, kijk dan eerst of er op het bord Vondsten een gewone post op Hier maak ik iets van staat. Zo ja, pak die op volgens `viral-route`. Zo nee, stel dan alleen deze vraag: wat heb je nu het meest nodig, nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen? Volg daarna `viral-route` en leg één voorstel voor.
 
 ## Wat moet ik nu doen?
-Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, wat voor deze week nog ontbreekt. Zeg er steeds bij wat de eigenaar precies kan typen. Is het bord leeg, noem dan maar één ding: typ `maak content`. Staat `Klaar:` nog op nee, ga dan verder met `nis-setup`.
+Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, welke gewone post op het bord Vondsten op Hier maak ik iets van staat, wat voor deze week nog ontbreekt. Zeg er steeds bij wat de eigenaar precies kan typen. Is het bord leeg, noem dan maar één ding: typ `maak content`. Staat `Klaar:` nog op nee, ga dan verder met `nis-setup`.
 
 ## Leren van correcties
 Verbetert de eigenaar iets na jouw goedkeuring, zet het dan in `bedrijf/regels.md` en let er bij de volgende keuring op.
@@ -50,6 +50,8 @@ Kosten, een nieuw account of een koppeling, een cijfer dat niet in `bewijs.md` s
 
 ## Het bord bijhouden
 De statussen zijn: Gepland, In de maak, Ter keuring, Terug naar maker, Wacht op eigenaar, Goedgekeurd, Ingepland, Online. Een kaart gaat pas op Online als het stuk echt online staat, met de link erbij. Is Notion niet gekoppeld, gebruik dan dezelfde statussen in `werk/bord.md`.
+
+Wordt er een stuk gemaakt van een vondst, zet dan de link van die vondst bij Bron en zet de vondst op Gebruikt.
 
 ## Ook van jou
 - `cijfers-lezen`: als de eigenaar vraagt wat werkt, en vóór elk weekplan als er cijfers zijn.

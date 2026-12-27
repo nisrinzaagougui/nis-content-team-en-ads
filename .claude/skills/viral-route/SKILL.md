@@ -26,6 +26,15 @@ Meer hoeft de eigenaar niet te kiezen. Jij kiest daarna het onderwerp, het voorb
 | **Middle of funnel** | Mensen gaan je vertrouwen | mensen kijken, maar vragen niets |
 | **Bottom of funnel** | Mensen zetten een stap naar het aanbod | mensen vertrouwen je, maar weten niet wat ze kunnen doen |
 
+### Staat er een vondst op Hier maak ik iets van
+Kijk hier als eerste naar, nog voor de vraag hierboven. Neem de kaart die er het langst staat en die nog niet gebruikt is. De eigenaar heeft het voorbeeld dan al gekozen, dus je slaat stap 2 over.
+1. Zeg welke vondst je oppakt en kies zelf het funneldeel dat erbij past.
+2. Vraag om wat nog ontbreekt: een eigen verhaal, mening of ervaring bij dit onderwerp, en een echte klantzin als er nog geen passende in `klant.md` staat.
+3. Ga verder met stap 4. Na de ja op je voorstel schrijft de maker het script.
+4. Zet het stuk op het Contentbord met de link van de vondst bij Bron, en zet de vondst op Gebruikt.
+
+Staan er advertenties op Hier maak ik iets van, geef die dan door aan de Adsmanager. Die gaat pas verder als advertenties aan staan.
+
 ## 2. Onderzoek
 Wie: Contentmaker.
 1. Kijk eerst in `werk/onderzoek/niche/` of er recent onderzoek ligt.
@@ -33,7 +42,7 @@ Wie: Contentmaker.
 3. Is Apify niet gekoppeld, gebruik dan `voorbeeld-onderzoeken` met openbare voorbeelden die de eigenaar aanlevert of die je zelf kunt bekijken.
 4. Kies één tot drie uitschieters in de vorm die je wilt maken. Ontleed ze met `stuk-ontleden`: opening, opbouw, tempo en waarom iemand het zou delen.
 
-Klaar als: bij elk voorbeeld staan een link, de score of het bereik, en de opbouw in eigen woorden.
+Klaar als: bij elk voorbeeld staan een link, de score of het bereik, en de opbouw in eigen woorden, en de vondsten staan op het bord met `vondsten-bewaren`.
 
 ## 3. Klantzin
 Wie: Klantonderzoeker. Zoek bij het onderwerp een echte zin van de klant. Is er geen, vraag de eigenaar dan wat klanten hierover zeggen. Zonder klantzin gaat het stuk niet door.

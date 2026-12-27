@@ -24,7 +24,7 @@ Alles in `bedrijf/`, vooral `advertenties.md`. Staat daar `Advertenties aan: nee
 3. **Verdeel het werk.** Adsonderzoeker (voorbeeld en cijfers) > Adsmaker (advertentie) > jij (keuring) > Chef Ads (klaarzetten en bijhouden).
 4. **Keur** met `advertentie-keuren`. Zeg bij een afkeuring wat het moet worden.
 
-Houd advertenties op het Advertentiebord en gewone content op het Contentbord.
+Houd advertenties op het Advertentiebord en gewone content op het Contentbord. Wat anderen adverteren staat op het bord Vondsten. Staat daar een advertentie op Hier maak ik iets van, gebruik die dan als voorbeeld voor de volgende test. Zet de link bij Bron en de vondst op Gebruikt.
 
 ## Verdieping
 Pak dit erbij als de opdracht erom vraagt:

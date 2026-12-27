@@ -8,7 +8,7 @@ description: "Zoekt een voorbeeld van dezelfde vorm dat al werkt en haalt de opb
 # Voorbeeld onderzoeken
 
 ## Vinden
-1. Begin bij stukken van de eigenaar zelf die goed liepen. Kijk dan in `werk/onderzoek/niche/` naar gevonden uitschieters. Kijk daarna bij de accounts in `instellingen.md`.
+1. Begin bij stukken van de eigenaar zelf die goed liepen. Kijk dan in `werk/onderzoek/niche/` naar gevonden uitschieters en op het bord Vondsten. Kijk daarna bij de accounts in `instellingen.md`.
 2. Gebruik alleen openbare informatie. Log nergens in en like, volg of reageer niet.
 3. Zoek dezelfde vorm als het stuk dat gemaakt wordt.
 4. Vergelijk een stuk met andere recente stukken van hetzelfde account. Het telt als sterk wanneer het daar duidelijk bovenuit komt. Schrijf de cijfers op die je echt zag. Zie je geen cijfers, schrijf dan "cijfers niet zichtbaar".
@@ -25,4 +25,4 @@ Beantwoord in eigen woorden:
 ## Vertalen
 Schrijf de opbouw op als stappen, zonder de woorden van de maker. Leg daar de klantzin en het materiaal van de eigenaar naast. Lijkt de nieuwe tekst nog op het voorbeeld, begin dan opnieuw vanuit de klantzin.
 
-Bewaar het voorbeeld in Voorbeelden, met link, vorm, account, cijfers, opbouw en datum.
+Zet het voorbeeld meteen op het bord met `vondsten-bewaren`. Schrijf de opbouw in stappen op de kaart zelf.

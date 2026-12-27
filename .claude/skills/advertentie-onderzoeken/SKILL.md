@@ -13,6 +13,7 @@ description: "Onderzoekt openbare advertenties van anderen en de cijfers van het
 3. Let op advertenties die al langere tijd lopen. Dat is een aanwijzing dat ze werken, geen bewijs.
 4. Leg vast: link, adverteerder, startdatum als die zichtbaar is, soort, eerste zin, opbouw, aanbod en datum waarop je keek.
 5. Beschrijf waarom de opbouw werkt. Neem geen tekst, beeld of claim over.
+6. Zet de vondsten meteen op het bord met `vondsten-bewaren`. Vraag daar niet eerst naar.
 
 ## Eigen cijfers
 1. Noteer periode, bron en het moment waarop je keek.
@@ -23,4 +24,4 @@ description: "Onderzoekt openbare advertenties van anderen en de cijfers van het
 ## Wat mag het kosten
 Gebruik de som in `bedrijf/advertenties.md`. Laat de berekening zien. Ontbreekt een getal, dan is er nog geen grens en zeg je welk getal nodig is.
 
-Bewaar het in `werk/advertenties/onderzoek/` of `werk/advertenties/cijfers/`, met de datum in de naam.
+Bewaar het hele verslag in `werk/advertenties/onderzoek/` of `werk/advertenties/cijfers/`, met de datum in de naam.

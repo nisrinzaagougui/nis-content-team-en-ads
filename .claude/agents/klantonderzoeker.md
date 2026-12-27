@@ -6,6 +6,7 @@ skills:
   - klant-scherp-maken
   - twijfels-in-kaart
   - niche-onderzoeken
+  - vondsten-bewaren
 ---
 
 > Onderdeel van Nis Content Team en Ads. Eigendom van Nis, te gebruiken volgens GEBRUIKSVOORWAARDEN.md.

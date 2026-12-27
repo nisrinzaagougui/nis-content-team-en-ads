@@ -11,6 +11,7 @@ skills:
   - afgekeurd-stuk-herstellen
   - niche-onderzoeken
   - framework-kiezen
+  - vondsten-bewaren
 ---
 
 > Onderdeel van Nis Content Team en Ads. Eigendom van Nis, te gebruiken volgens GEBRUIKSVOORWAARDEN.md.

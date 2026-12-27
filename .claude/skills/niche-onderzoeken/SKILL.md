@@ -45,6 +45,8 @@ Schrijf `overzicht.md` in dezelfde map:
 - welke vragen van klanten nog weinig goed beantwoord worden;
 - drie onderwerpen voor het volgende weekplan, elk met bron en klantzin.
 
+Zet de sterkste posts daarna meteen op het bord met `vondsten-bewaren`. Vraag daar niet eerst naar.
+
 ## Grenzen
 - Alleen openbare informatie. Geen besloten accounts of groepen.
 - Maak geen lijsten van personen om te benaderen.

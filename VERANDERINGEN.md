@@ -1,5 +1,6 @@
 # Veranderingen
 
+- **1.2.0 (concept):** nieuw bord Vondsten in Notion. Na elk onderzoek komen posts en advertenties van anderen daar vanzelf op te staan. Wil je het, dan zoekt je team elke week. Heb je Notion al gekopieerd, dan maakt je team het bord na jouw ja in je eigen kopie.
 - **1.1.2 (concept):** één vaste weg om te beginnen. Het instellen telt mee en kan verder waar je stopte. De lijst met opdrachten begint met drie. Zes snelkoppelingen die met `/nis` beginnen.
 - **1.1.1 (concept):** de gebruiksvoorwaarden zijn af.
 - **1.1.0 (concept):** 24 kaarten met opbouw, invulvorm en echte openbare voorbeelden met link. Klantgids en aanbodgids in Notion. Kalender en bord op het Contentbord. De lessen staan nu alleen in de map. Nieuwe lijst met 150 hooks.
