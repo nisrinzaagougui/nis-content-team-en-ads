@@ -62,7 +62,7 @@ Het advertentieteam begint pas als in `bedrijf/advertenties.md` staat: `Adverten
 2. **De lezer moet zichzelf meteen herkennen.** Elk stuk begint bij een zin of situatie uit `bedrijf/klant.md`.
 3. **Leen alleen van dezelfde vorm.** Een carrousel leert van een carrousel, een praatvideo van een praatvideo. Neem de opbouw over, nooit de woorden of het beeld.
 4. **Eén onderwerp en één oproep per stuk.**
-5. **Een cijfer of resultaat mag alleen als het in `bedrijf/bewijs.md` staat** met "mag gebruikt worden: ja". Beloof nooit een inkomen of een vast resultaat.
+5. **Een cijfer of resultaat mag alleen als het in `bedrijf/bewijs.md` staat** met "mag gebruikt worden: ja". Dat geldt voor bewijs en resultaten. Een bedrag in een echte klantzin of een aantal in een tip van de eigenaar mag wel, met de bron erbij. Beloof nooit een inkomen of een vast resultaat.
 6. **Niet schrijven zonder drie dingen:** een echt voorbeeld met link in dezelfde vorm, een echte klantzin, en een eigen verhaal, mening of ervaring van de eigenaar. Ontbreekt er een, vraag erom en schrijf nog niets. Een verzonnen voorbeeldscript telt niet als echt voorbeeld.
 7. **Niet maken om te maken.** Is de opening of de inhoud niet sterk, dan gaat het stuk niet door.
 8. **De maker keurt niet zijn eigen werk.** De Contentmanager keurt content, de Adsmanager keurt advertenties.

@@ -52,12 +52,12 @@ Lees daarna één kaart terug om te zien of het gelukt is. Zeg tegen de eigenaar
 | Gebruikt | er is een eigen stuk van gemaakt. Zet dit pas als dat stuk op het Contentbord of Advertentiebord staat |
 | Valt af | niets meer |
 
-Alleen de eigenaar kiest Bewaren, Hier maak ik iets van en Valt af. Neem van een vondst de opbouw mee, nooit de woorden, het beeld of een belofte.
+Alleen de eigenaar kiest Bewaren, Hier maak ik iets van en Valt af. Dat mag op het bord, of gewoon in het gesprek, bijvoorbeeld: "maak iets van nummer 2". Jij past de stand dan aan. Zonder Notion laat je de vondsten genummerd in het gesprek zien en vraag je welke de eigenaar wil gebruiken. Neem van een vondst de opbouw mee, nooit de woorden, het beeld of een belofte.
 
 Vondsten blijven apart van Voorbeelden en hooks. Daar staat wat al gekozen en nagekeken is.
 
 ## 5. Elke week vanzelf
-Dit mag alleen als de eigenaar het wil. Vraag het één keer, na het eerste geslaagde onderzoek: "Zal ik dit elke week vanzelf doen?" Noteer het antwoord in `instellingen.md`.
+Dit mag alleen als de eigenaar het wil. Vraag het één keer, na het eerste geslaagde onderzoek: "Zal ik dit elke week vanzelf doen?" Noteer het antwoord in `instellingen.md`. Mist daar een regel, voeg die dan toe.
 
 Bij een ja:
 1. Spreek af: welke dag, welke accounts of onderwerpen, en hoeveel het per keer en per maand hooguit mag kosten.

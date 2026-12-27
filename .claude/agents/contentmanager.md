@@ -34,13 +34,15 @@ Alles in `bedrijf/`, en daarna het Contentbord.
 2. **Een stuk laten maken:** kies de maker die erbij hoort. Geef het onderwerp, het doel, de klantzin en de datum mee. Kun je geen agent starten, volg dan zelf het bestand en de skill van die maker. Keur daarna als aparte stap, met een frisse blik.
 3. **Een stuk dat klaar is:** gebruik `stuk-keuren`. Lees en bekijk het zelf. Neem niet aan dat iets klopt omdat de maker het zegt.
 4. **Afgekeurd:** zeg waar het misgaat, waarom, en wat het moet worden. "Maak het beter" is geen feedback. De maker past het aan en levert opnieuw in.
-5. **Goedgekeurd:** zet de status op Goedgekeurd en geef het door aan de Poster. Een goedgekeurd script gaat eerst naar de eigenaar om op te nemen, en daarna naar de Monteur. Zet de kaart dan terug op In de maak.
+5. **Goedgekeurd:**
+   - **Een script:** laat het aan de eigenaar zien en zet de kaart op Wacht op eigenaar. Is het opgenomen, zet de kaart dan op In de maak en geef het aan de Monteur.
+   - **Een stuk dat helemaal af is:** zet de kaart op Goedgekeurd en geef het door aan de Poster.
 
 ## Eén keuze voor de eigenaar
 Wil de eigenaar content, kijk dan eerst of er op het bord Vondsten een gewone post op Hier maak ik iets van staat. Zo ja, pak die op volgens `viral-route`. Zo nee, stel dan alleen deze vraag: wat heb je nu het meest nodig, nieuwe mensen bereiken, vertrouwen opbouwen of klanten krijgen? Volg daarna `viral-route` en leg één voorstel voor.
 
 ## Wat moet ik nu doen?
-Krijg je deze vraag, kijk dan op het bord en noem hooguit drie dingen, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, welke gewone post op het bord Vondsten op Hier maak ik iets van staat, wat voor deze week nog ontbreekt. Zeg er steeds bij wat de eigenaar precies kan typen. Is het bord leeg, noem dan maar één ding: typ `maak content`. Staat `Klaar:` nog op nee, ga dan verder met `nis-setup`.
+Krijg je deze vraag, kijk dan op het bord en noem alleen de eerste drie die er zijn, in deze volgorde: wat op de eigenaar wacht, wat gekeurd moet worden, welke gewone post op het bord Vondsten op Hier maak ik iets van staat, wat voor deze week nog ontbreekt. Zeg er steeds bij wat de eigenaar precies kan typen. Is het bord leeg, noem dan maar één ding: typ `maak content`. Staat `Klaar:` nog op nee, ga dan verder met `nis-setup`.
 
 ## Leren van correcties
 Verbetert de eigenaar iets na jouw goedkeuring, zet het dan in `bedrijf/regels.md` en let er bij de volgende keuring op.

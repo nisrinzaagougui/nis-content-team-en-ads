@@ -61,7 +61,7 @@ Ben je gewend aan je team? Dan kun je ook dit typen:
 
 ## Waar vind je wat je team vindt?
 
-Op het bord **Vondsten** in je Notion. Na elk onderzoek zet je team daar vanzelf de sterkste posts en advertenties van anderen op, met link. Wil je ergens iets van maken, zet de kaart dan op **Hier maak ik iets van**. Typ daarna in Claude **maak content**. Je team vraagt om jouw eigen verhaal of mening en schrijft dan het script.
+Op het bord **Vondsten** in je Notion. Na elk onderzoek zet je team daar vanzelf de sterkste posts en advertenties van anderen op, met link. Wil je ergens iets van maken, zet de kaart dan op **Hier maak ik iets van**. Werk je zonder Notion, zeg dan in Claude welke vondst je wilt gebruiken. Typ daarna in Claude **maak content**. Je team vraagt om jouw eigen verhaal of mening en schrijft dan het script.
 
 ## Advertenties
 

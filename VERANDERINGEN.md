@@ -1,5 +1,6 @@
 # Veranderingen
 
+- **1.2.1 (concept):** verbeterd na een test van begin tot eind. Je akkoord wordt bewaard, je kunt overal stoppen, en zonder Notion of Apify kom je ook tot een script. Je team vraagt vooraf of een klantverhaal gebruikt mag worden.
 - **1.2.0 (concept):** nieuw bord Vondsten in Notion. Na elk onderzoek komen posts en advertenties van anderen daar vanzelf op te staan. Wil je het, dan zoekt je team elke week. Heb je Notion al gekopieerd, dan maakt je team het bord na jouw ja in je eigen kopie.
 - **1.1.2 (concept):** één vaste weg om te beginnen. Het instellen telt mee en kan verder waar je stopte. De lijst met opdrachten begint met drie. Zes snelkoppelingen die met `/nis` beginnen.
 - **1.1.1 (concept):** de gebruiksvoorwaarden zijn af.

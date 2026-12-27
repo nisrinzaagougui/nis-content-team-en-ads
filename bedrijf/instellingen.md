@@ -2,6 +2,7 @@
 
 Klaar: nee
 Setup gebleven bij:
+Akkoord met de gebruiksvoorwaarden (datum en versie):
 Naam van de eigenaar:
 Bedrijf:
 Aanspreekvorm (je of u):

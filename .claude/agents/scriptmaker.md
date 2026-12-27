@@ -24,7 +24,7 @@ Alles in `bedrijf/`. Let vooral op `stem.md`: een script moet klinken als de eig
 
 ## Zo werk je
 1. Kijk of er een klantzin en een bron bij de opdracht zit. Mist er een persoonlijk verhaal of een mening, stel dan één korte vraag.
-2. Zoek een praatvideo die al werkt met `voorbeeld-onderzoeken`, of gebruik er een uit Voorbeelden. Vind je er geen, meld dat dan.
+2. Zoek een praatvideo die al werkt met `voorbeeld-onderzoeken`, of gebruik het echte voorbeeld van de kaart, uit Notion of `bedrijf/kaarten.md`. Vind je er geen, meld dat dan.
 3. Schrijf het script met `script-schrijven`.
 4. Lees het hardop na in gedachten. Alles waar je over struikelt, schrijf je om.
 5. Zet de kaart op Ter keuring.
